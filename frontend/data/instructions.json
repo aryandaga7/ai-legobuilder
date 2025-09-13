@@ -1,0 +1,29 @@
+{
+  "steps": [
+    {
+      "stepNumber": 1,
+      "imageUrl": "/images/step1.png",
+      "description": "Take one 4x2 red brick. This will be the base of our car."
+    },
+    {
+      "stepNumber": 2,
+      "imageUrl": "/images/step2.png",
+      "description": "Find two 2x1 black bricks with wheels attached. These are your axle assemblies."
+    },
+    {
+      "stepNumber": 3,
+      "imageUrl": "/images/step3.png",
+      "description": "Attach the first wheel assembly to the front underside of the red brick."
+    },
+    {
+      "stepNumber": 4,
+      "imageUrl": "/images/step4.png",
+      "description": "Attach the second wheel assembly to the rear underside of the red brick."
+    },
+    {
+      "stepNumber": 5,
+      "imageUrl": "/images/step5.png",
+      "description": "Place the 2x2 yellow transparent brick on the front of the car as a windshield. Your car is complete!"
+    }
+  ]
+}
